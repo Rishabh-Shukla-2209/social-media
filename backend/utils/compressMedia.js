@@ -9,8 +9,6 @@ async function compressImage(buffer, mimeType) {
     return await image.png({ compressionLevel: 9 }).toBuffer();
   } else if (mimeType === 'image/webp') {
     return await image.webp({ quality: 80 }).toBuffer();
-  } else if (mimeType === 'image/tiff') {
-    return await image.tiff().toBuffer();
   } else {
     // Default to JPEG for everything else
     return await image.jpeg({ quality: 80 }).toBuffer();
