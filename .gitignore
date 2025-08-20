@@ -1,0 +1,36 @@
+# Root-level ignores
+node_modules/
+.env
+dist/
+*.log
+.DS_Store
+
+# Ignore node_modules inside all subfolders
+**/node_modules/
+**/.env
+
+# Build outputs
+**/build/
+**/dist/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Vite or Webpack specific
+frontend/.vite/
+frontend/.next/
+frontend/.nuxt/
+
+# Backend specific
+backend/logs/
+backend/tmp/
+backend/.cache/
+
+# Ignore IDE/editor configs
+.vscode/
+.idea/
+*.swp
+
+# Optional: Ignore test coverage
+**/coverage/

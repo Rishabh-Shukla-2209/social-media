@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@layer base {
+    form {
+        @apply bg-white flex flex-col gap-5 px-8 py-6 w-130;
+    }
+
+    input{
+        @apply border rounded px-3 py-2 font-extralight mt-1.5 w-full;
+    }
+
+    form button{
+        @apply bg-blue-600 text-white text-lg py-2.5 rounded w-full cursor-pointer;
+    }
+}
